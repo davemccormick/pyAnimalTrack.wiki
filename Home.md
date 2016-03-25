@@ -17,3 +17,6 @@ Simply commit the newly generated files to the gh-pages branch in gh-pages/html 
 
 Your updated documentation should be available within 10m.
 http://davemccormick.github.io/pyAnimalTrack/
+
+Tutorial to setup found here:
+http://raxcloud.blogspot.com.au/2013/02/documenting-python-code-using-sphinx.html
