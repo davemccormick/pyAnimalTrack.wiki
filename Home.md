@@ -8,8 +8,11 @@ pip install -U Sphinx
 
 This requires 2 branches with an individual check out each, the master where the actual source code lives, and a gh-pages branch which has the documentation.
 The folder structure should look like:
+
 `Project`
+
 `|-pyAnimalTrack <master`
+
 `|-pyAnimalTrackDocs/html <gh-pages`
 
 
