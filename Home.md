@@ -17,7 +17,7 @@ The folder structure should look like:
 
 
 From the root of the checked out master repo run:
-sphinx-apidoc -f -o docs/ src/
+sphinx-apidoc -f -o docs/ src/pyAnimalTrack/
 cd into docs/
 run make html
 
